@@ -1,0 +1,9 @@
+{
+  "dir": "assets/images/frames/",
+  "ext": "webp",
+  "canvas": 512,
+  "baseline": 20,
+  "note": "帧清单是产图 / 运行时 / 校验三方唯一事实来源。actions 里的 frames 必须与磁盘文件数量一致；所有动画（loop 与 once）至少 5 帧、禁止 2 帧循环替换，loop 建议 5-10、once 建议 5-8；产图走逐帧单图（1 帧 = 1 张，禁止网格合并）；ext 由 art_toolkit.py webp 自动改写。",
+  "characters": {},
+  "fx": {}
+}
